@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">MyPortfolio</a>
+
+      <!-- Menu button for mobile -->
+      <button id="menuBtn" class="menu-btn">&#9776;</button>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+
+      <div class="hero-text">
+        <p>Hello, I am</p>
+        <h1>Satiksha Swami</h1>
+        <h2>Web Developer Intern</h2>
+        <p class="hero-desc">I like to build simple and responsive websites using HTML, CSS and JavaScript.</p>
+        <a href="#projects" class="btn">See My Projects</a>
+      </div>
+
+     
+      <!-- <img src="MyPhoto.jpeg" alt="My photo">  -->
+   
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="title">About Me</h2>
+      <div class="about-box">
+        <p>
+          I am a final year MCA student. I am doing my first internship
+          and learning how real websites are built.
+        </p>
+        <p>
+          I enjoy learning new things, solving small problems and making
+          websites look clean and simple.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section gray" id="skills">
+    <div class="container">
+      <h2 class="title">My Skills</h2>
+      <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Flexbox &amp; Grid</div>
+        <div class="skill">ReactJs</div>
+        <div class="skill">SQL</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">Git &amp; GitHub</div>
+        <div class="skill">Responsive Design</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="title">My Projects</h2>
+      <div class="cards">
+
+        <div class="card">
+          <h3>Landing Page</h3>
+          <p>A responsive landing page with a navbar, hero section, features and footer.</p>
+          <p class="tech">HTML, CSS</p>
+          <a href="https://github.com/SatikshaSwami/OIBSIP/tree/main/WebDev-L1-LandingPage" class="link">GitHub Link</a>
+        </div>
+
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>This website. It shows my skills, projects and contact details.</p>
+          <p class="tech">HTML, CSS, JavaScript</p>
+          <a href="#" class="link">GitHub Link</a>
+        </div>
+
+        <div class="card">
+          <h3>To-Do List</h3>
+          <p>A simple app to add and remove daily tasks. (Placeholder)</p>
+          <p class="tech">HTML, CSS, JavaScript</p>
+          <a href="#" class="link">GitHub Link</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section gray" id="contact">
+    <div class="container">
+      <h2 class="title">Contact Me</h2>
+
+      <div class="contact-box">
+        <p><strong>Name:</strong> Satiksha Swami</p>
+        <p><strong>Email:</strong> satikshaswami13@gmail.com</p>
+        <p class="social">
+          <a href="https://github.com/SatikshaSwami">GitHub</a>
+          <a href="https://www.linkedin.com/in/satiksha-swami/">LinkedIn</a>
+        </p>
+
+        <!-- Simple form (checked by portfolio.js) -->
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name">
+          <input type="text" id="email" placeholder="Your Email">
+          <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn">Send</button>
+          <p id="formMessage"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
