@@ -7,7 +7,7 @@ This repository contains all the tasks I completed during my **Web Development a
 
 | Level | Task | Project | Tech Used | Live Demo |
 | ----- | ---- | ------- | --------- | --------- |
-| 1 | Task 1 | [Landing Page](Level-1/Task-1-Landing-Page) | HTML, CSS | [View](https://your-username.github.io/your-repo-name/Level-1/Task-1-Landing-Page/) |
+| 1 | Task 1 | [Landing Page](Level-1/Task-1-Landing-Page) | HTML, CSS | [View](https://github.com/SatikshaSwami/OIBSIP/tree/main/WebDev-L1-LandingPage) |
 | 1 | Task 2 | [Personal Portfolio](Level-1/Task-2-Personal-Portfolio) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-1/Task-2-Personal-Portfolio/) |
 | 1 | Task 3 | [Temperature Converter](Level-1/Task-3-Temperature-Converter) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-1/Task-3-Temperature-Converter/) |
 | 2 | Task 1 | [Calculator](Level-2/Task-1-Calculator) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-2/Task-1-Calculator/) |
