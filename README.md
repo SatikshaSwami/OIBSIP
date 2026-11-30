@@ -131,11 +131,9 @@ Oasis-Infobyte-Internship/
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/SatikshaSwami/OIBSIP.git
    ```
 2. Open any task folder
-3. Double-click `index.html` to open it in your browser
-   (for **Task 4 – Login System**, open `login.html` instead)
 
 > No installation or build step is needed. Keep the HTML, CSS and JS files of each project in the same folder.
 
