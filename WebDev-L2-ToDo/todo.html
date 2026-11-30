@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+  <main class="app">
+
+    <h1>My To-Do List</h1>
+    <p class="subtitle">Add your tasks, finish them and tick them off.</p>
+
+    <form id="taskForm" class="add-form" novalidate>
+      <input type="text" id="taskInput" placeholder="What do you need to do?" maxlength="100" autocomplete="off">
+      <button type="submit" class="btn">Add Task</button>
+    </form>
+    <p class="error" id="errorMessage"></p>
+
+    <div class="lists">
+
+      <!-- Pending tasks -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Pending Tasks</h2>
+          <span class="count" id="pendingCount">0 pending</span>
+        </div>
+
+        <ul id="pendingList" class="task-list"></ul>
+        <p class="empty" id="pendingEmpty">Nothing pending. Enjoy your free time! &#127881;</p>
+      </section>
+
+      <!-- Completed tasks -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Completed Tasks</h2>
+          <span class="count count-done" id="completedCount">0 completed</span>
+        </div>
+
+        <ul id="completedList" class="task-list"></ul>
+        <p class="empty" id="completedEmpty">No completed tasks yet. You can do it! &#128170;</p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <script src="todo.js"></script>
+</body>
+</html>

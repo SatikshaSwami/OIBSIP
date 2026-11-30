@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-page">
+
+  <main class="auth-card">
+
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Login to your account</p>
+
+    <form id="loginForm" novalidate>
+
+      <label for="identifier">Username or Email</label>
+      <input type="text" id="identifier" placeholder="Enter your username or email" autocomplete="username">
+      <p class="field-error" id="identifierError"></p>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+      <p class="field-error" id="passwordError"></p>
+
+      <label class="show-password">
+        <input type="checkbox" id="showPassword"> Show password
+      </label>
+
+      <button type="submit" class="btn">Login</button>
+
+      <p class="form-message" id="formMessage"></p>
+    </form>
+
+    <p class="switch">New here? <a href="register.html">Create an account</a></p>
+
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

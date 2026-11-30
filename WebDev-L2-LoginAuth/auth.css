@@ -1,0 +1,315 @@
+/* =====================================================
+   THEME: violet + pink (different from the earlier blue pages)
+   Violet  #7c3aed  buttons and highlights
+   Plum    #4c1d95  headings, top bar
+   Pink    #db2777  gradient end
+   Lilac   #f5f3ff  dashboard background
+   ===================================================== */
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333333;
+}
+
+/* =====================================================
+   LOGIN / REGISTER PAGES
+   ===================================================== */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #4c1d95, #7c3aed, #db2777);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 30px 28px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.auth-card h1 {
+  font-size: 30px;
+  text-align: center;
+  color: #4c1d95;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777777;
+  margin-bottom: 24px;
+}
+
+/* ===== FORM ===== */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 2px solid #ddd6fe;
+  border-radius: 8px;
+  background-color: #faf9ff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #7c3aed;
+  background-color: #ffffff;
+}
+
+/* Red border on a wrong field (class added by JavaScript) */
+input.invalid {
+  border-color: #dc2626;
+}
+
+/* Error text under each field */
+.field-error {
+  min-height: 22px;              /* keeps the space so the layout does not jump */
+  margin: 4px 0 6px;
+  font-size: 13px;
+  color: #dc2626;
+}
+
+/* Password rules */
+.rules {
+  list-style: none;
+  margin: -2px 0 12px;
+  font-size: 13px;
+}
+
+.rules li {
+  color: #888888;
+  padding-left: 22px;
+  position: relative;
+}
+
+.rules li::before {
+  content: "\2715";              /* cross */
+  position: absolute;
+  left: 0;
+  color: #dc2626;
+}
+
+.rules li.ok {
+  color: #15803d;
+}
+
+.rules li.ok::before {
+  content: "\2713";              /* tick */
+  color: #15803d;
+}
+
+.show-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 18px;
+  font-size: 14px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  width: 100%;
+  padding: 13px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #7c3aed;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #6d28d9;
+}
+
+.btn:disabled {
+  background-color: #c4b5fd;
+  cursor: not-allowed;
+}
+
+/* ===== MESSAGES ===== */
+.form-message {
+  min-height: 24px;
+  margin-top: 14px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.form-message.error {
+  color: #dc2626;
+}
+
+.form-message.success {
+  color: #15803d;
+}
+
+.switch {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 15px;
+  color: #666666;
+}
+
+.switch a {
+  color: #7c3aed;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   DASHBOARD PAGE
+   ===================================================== */
+.dash-page {
+  background-color: #f5f3ff;
+}
+
+/* Page is hidden until dashboard.js confirms the login */
+.checking .page {
+  display: none;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Logout button in the top bar */
+.btn-light {
+  width: auto;
+  padding: 9px 22px;
+  font-size: 15px;
+  color: #4c1d95;
+  background-color: #ffffff;
+}
+
+.btn-light:hover {
+  background-color: #ede9fe;
+}
+
+.dash {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.dash h1 {
+  font-size: 32px;
+  color: #4c1d95;
+  margin-bottom: 6px;
+}
+
+.dash-sub {
+  color: #666666;
+  margin-bottom: 30px;
+}
+
+.info-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info-card {
+  flex: 1 1 280px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-top: 5px solid #7c3aed;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(76, 29, 149, 0.12);
+}
+
+.info-card h2 {
+  font-size: 19px;
+  color: #4c1d95;
+  margin-bottom: 12px;
+}
+
+.info-card p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  word-break: break-word;        /* long emails never overflow the card */
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #15803d;
+  background-color: #dcfce7;
+  border-radius: 50px;
+}
+
+.hash {
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  color: #4c1d95;
+  background-color: #f5f3ff;
+  border-radius: 6px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 20px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 26px;
+  }
+
+  .topbar {
+    padding: 12px 16px;
+  }
+
+  .dash {
+    padding: 28px 16px;
+  }
+
+  .dash h1 {
+    font-size: 26px;
+  }
+}

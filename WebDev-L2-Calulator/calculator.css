@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+/* ===== CALCULATOR BOX ===== */
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  padding: 24px 20px 18px;
+  background-color: #1e293b;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  font-size: 18px;
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 14px;
+}
+
+/* ===== DISPLAY SCREEN ===== */
+.screen {
+  min-height: 100px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  text-align: right;
+  background-color: #0f172a;
+  border-radius: 12px;
+  overflow: hidden;              
+}
+
+.expression {
+  min-height: 22px;
+  font-size: 15px;
+  color: #94a3b8;
+  word-break: break-all;
+}
+
+.display {
+  margin-top: 6px;
+  font-size: 40px;
+  font-weight: bold;
+  color: #ffffff;
+  word-break: break-all;
+}
+
+/* JavaScript adds these classes when the text is long or is an error */
+.display.small {
+  font-size: 26px;
+}
+
+.display.error {
+  font-size: 20px;
+  color: #f87171;
+}
+
+/* ===== BUTTONS  ===== */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);   
+  gap: 10px;
+}
+
+.btn {
+  padding: 18px 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #334155;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background-color: #475569;
+}
+
+.btn:active {
+  transform: scale(0.94);                  
+}
+
+.btn-light {
+  color: #0f172a;
+  background-color: #cbd5e1;
+}
+
+.btn-light:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-operator {
+  background-color: #2563eb;
+}
+
+.btn-operator:hover {
+  background-color: #3b82f6;
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+.btn-equals {
+  background-color: #f97316;
+}
+
+.btn-equals:hover {
+  background-color: #fb923c;
+}
+
+.hint {
+  margin-top: 14px;
+  font-size: 12px;
+  text-align: center;
+  color: #64748b;
+}
+
+@media (max-width: 360px) {
+  .btn {
+    padding: 15px 0;
+    font-size: 20px;
+  }
+
+  .display {
+    font-size: 34px;
+  }
+}

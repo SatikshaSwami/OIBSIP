@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<!-- "checking" hides the page until dashboard.js confirms the user is logged in -->
+<body class="dash-page checking">
+
+  <div class="page">
+
+    <header class="topbar">
+      <span class="brand">MyApp</span>
+      <button type="button" class="btn btn-light" id="logoutBtn">Logout</button>
+    </header>
+
+    <main class="dash">
+      <h1>Welcome, <span id="welcomeName"></span>!</h1>
+      <p class="dash-sub">You are logged in. This page can only be seen after a successful login.</p>
+
+      <div class="info-cards">
+
+        <div class="info-card">
+          <h2>Your Account</h2>
+          <p><strong>Username:</strong> <span id="infoUsername"></span></p>
+          <p><strong>Email:</strong> <span id="infoEmail"></span></p>
+          <p><strong>Registered on:</strong> <span id="infoRegistered"></span></p>
+        </div>
+
+        <div class="info-card">
+          <h2>Your Session</h2>
+          <p><strong>Logged in at:</strong> <span id="infoLoginTime"></span></p>
+          <p><strong>Status:</strong> <span class="badge">Active</span></p>
+        </div>
+
+        <div class="info-card">
+          <h2>Password Security</h2>
+          <p>Your password is never saved as plain text. Only a salted SHA-256 hash is stored:</p>
+          <p class="hash" id="infoHash"></p>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

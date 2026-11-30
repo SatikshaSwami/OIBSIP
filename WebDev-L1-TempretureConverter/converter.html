@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+
+  <main class="converter">
+
+    <h1>Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius, Fahrenheit and Kelvin</p>
+
+   
+    <form id="converterForm" novalidate>
+
+      <label for="tempInput">Temperature</label>
+      <input type="text" id="tempInput" placeholder="Enter a number, e.g. 25" inputmode="decimal" autocomplete="off">
+
+      <p class="error" id="errorMessage"></p>
+
+      <label for="unitSelect">Convert from</label>
+      <select id="unitSelect">
+        <option value="C">Celsius (&deg;C)</option>
+        <option value="F">Fahrenheit (&deg;F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+
+      <div class="buttons">
+        <button type="submit" class="btn">Convert</button>
+        <button type="button" class="btn btn-clear" id="clearBtn">Clear</button>
+      </div>
+
+    </form>
+
+    
+    <div class="results" id="results">
+      <div class="result-box" id="boxC">
+        <span class="unit-name">Celsius</span>
+        <span class="value" id="resultC">--</span>
+      </div>
+
+      <div class="result-box" id="boxF">
+        <span class="unit-name">Fahrenheit</span>
+        <span class="value" id="resultF">--</span>
+      </div>
+
+      <div class="result-box" id="boxK">
+        <span class="unit-name">Kelvin</span>
+        <span class="value" id="resultK">--</span>
+      </div>
+    </div>
+
+    <!-- Formulas for reference -->
+    <div class="formulas">
+      <h3>Formulas used</h3>
+      <p>&deg;F = (&deg;C &times; 9/5) + 32</p>
+      <p>&deg;C = (&deg;F &minus; 32) &times; 5/9</p>
+      <p>K = &deg;C + 273.15</p>
+    </div>
+
+  </main>
+
+  <script src="converter.js"></script>
+</body>
+</html>
