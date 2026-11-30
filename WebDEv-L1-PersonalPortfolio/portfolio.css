@@ -1,11 +1,10 @@
-/* ===== RESET ===== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Smooth scroll when clicking navbar links */
 html {
   scroll-behavior: smooth;
 }
@@ -26,7 +25,6 @@ ul {
   list-style: none;
 }
 
-/* ===== COMMON STYLES ===== */
 .container {
   max-width: 1000px;
   margin: 0 auto;
@@ -35,7 +33,7 @@ ul {
 
 .section {
   padding: 70px 0;
-  scroll-margin-top: 70px;      /* so the navbar does not hide the heading */
+  scroll-margin-top: 70px;      
 }
 
 .gray {
@@ -141,7 +139,7 @@ ul {
   margin-bottom: 25px;
 }
 
-/* On the blue hero the button is white so it stands out */
+
 .hero .btn {
   background-color: #ffffff;
   color: #1e3a8a;
@@ -151,7 +149,6 @@ ul {
   background-color: #dbeafe;
 }
 
-/* Round photo placeholder */
 .photo {
   width: 220px;
   height: 220px;
