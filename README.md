@@ -8,12 +8,12 @@ This repository contains all the tasks I completed during my **Web Development a
 | Level | Task | Project | Tech Used | Live Demo |
 | ----- | ---- | ------- | --------- | --------- |
 | 1 | Task 1 | [Landing Page](Level-1/Task-1-Landing-Page) | HTML, CSS | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L1-LandingPage/)|
-| 1 | Task 2 | [Personal Portfolio](Level-1/Task-2-Personal-Portfolio) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-1/Task-2-Personal-Portfolio/) |
-| 1 | Task 3 | [Temperature Converter](Level-1/Task-3-Temperature-Converter) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-1/Task-3-Temperature-Converter/) |
-| 2 | Task 1 | [Calculator](Level-2/Task-1-Calculator) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-2/Task-1-Calculator/) |
-| 2 | Task 2 | [Tribute Page](Level-2/Task-2-Tribute-Page) | HTML, CSS | [View](https://your-username.github.io/your-repo-name/Level-2/Task-2-Tribute-Page/) |
-| 2 | Task 3 | [To-Do Web App](Level-2/Task-3-Todo-App) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-2/Task-3-Todo-App/) |
-| 2 | Task 4 | [Login Authentication System](Level-2/Task-4-Login-System) | HTML, CSS, JavaScript | [View](https://your-username.github.io/your-repo-name/Level-2/Task-4-Login-System/login.html) |
+| 1 | Task 2 | [Personal Portfolio](Level-1/Task-2-Personal-Portfolio) | HTML, CSS, JavaScript | [View](https://satikshaswami.github.io/OIBSIP/WebDEv-L1-PersonalPortfolio/portfolio.html) |
+| 1 | Task 3 | [Temperature Converter](Level-1/Task-3-Temperature-Converter) | HTML, CSS, JavaScript | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L1-TempretureConverter/converter.html) |
+| 2 | Task 1 | [Calculator](Level-2/Task-1-Calculator) | HTML, CSS, JavaScript | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L2-Calulator/calculator.html) |
+| 2 | Task 2 | [Tribute Page](Level-2/Task-2-Tribute-Page) | HTML, CSS | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L2-Tribute/tribute.html) |
+| 2 | Task 3 | [To-Do Web App](Level-2/Task-3-Todo-App) | HTML, CSS, JavaScript | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L2-ToDo/todo.html) |
+| 2 | Task 4 | [Login Authentication System](Level-2/Task-4-Login-System) | HTML, CSS, JavaScript | [View](https://satikshaswami.github.io/OIBSIP/WebDev-L2-LoginAuth/login.html) |
 
 ---
 
