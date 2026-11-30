@@ -1,4 +1,4 @@
-# 🚀 Oasis Infobyte – Web Development Internship Projects
+# 🚀 Oasis Infobyte – Web Development And Designing Internship Projects
 
 This repository contains all the tasks I completed during my **Web Development and Designing internship at Oasis Infobyte**. I completed **Level 1 and Level 2** using **HTML, CSS and JavaScript**.
 
